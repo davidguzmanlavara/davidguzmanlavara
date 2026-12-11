@@ -1,16 +1,35 @@
-## Hi there 👋
+# David Guzmán Lavara
 
-<!--
-**davidguzmanlavara/davidguzmanlavara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DAW Student | Web Development**
 
-Here are some ideas to get you started:
+Valencia, Spain
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About me
+
+First-year Web Application Development student at CIPFP Mislata.
+Currently developing my skills in programming, web development
+and relational databases.
+
+### Technologies
+
+[![Technologies](https://skillicons.dev/icons?i=java,html,css,mysql)](https://skillicons.dev)
+
+### Development tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,idea,vscode,maven,linux)](https://skillicons.dev)
+
+### Education
+
+**Web Application Development (DAW)**  
+CIPFP Mislata · 2026 – Present
+
+### Currently learning
+
+- Object-oriented programming
+- Responsive web design
+- Database management
+- Version control and unit testing
+
+---
